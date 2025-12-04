@@ -1,4 +1,4 @@
-package com.bpi.SW1;
+package com.bpi.Seatwork1;
 
 
 public class SeatworkOne {
